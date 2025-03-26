@@ -29,14 +29,13 @@ Personally I use/recommend VSCode. Cursor and Windsurf also serve the same funct
 
 ## Step 4: Get an OpenAI API Key
 
-- **Sign Up for OpenAI:**  
-  Visit [OpenAI](https://platform.openai.com/signup) to create an account.
-- **Get Started:**  
-  Once logged in, follow the on-screen instructions or click **"Get Started"** to begin the process of generating an API key. If "Get Started" is not available, use the search bar at the top of the dashboard to search for "API keys" and then click on **"Create new secret key."**
+- **Sign Up for OpenAI and get started:**  
+  Visit [OpenAI](https://platform.openai.com/signup) to create an account. Once logged in, follow the on-screen instructions or click **"Get Started"** to begin the process of generating an API key. If "Get Started" is not available, use the search bar at the top of the dashboard to search for "API keys" and then click on **"Create new secret key."**
+- If you lose your key, no problem! You can always generate another one for free. 
 - **Important Security Note:**  
   Once generated, your API key will be displayed only once—store it somewhere secure as you will not be able to view it again. It is **crucial** you keep this safe and do not share it with anyone. If someone else gains access to your API key, they could make millions of API requests at your expense, costing you money!
 
-If you lose your key, no problem! You can always generate another one for free. 
+
 - **Billing Information:**  
   You will need to add a small amount of funds (approximately $5–$10) to your account to activate API usage.
 
@@ -44,7 +43,7 @@ If you lose your key, no problem! You can always generate another one for free.
 
 # Part 2: Making Your First Query
 
-Now that you're all set up, it's time to run your first query using ChatGPT!
+Now that you're all set up, it's time to run your first query using the OpenAI API!
 
 ## 5.1: Prepare Your Workspace and Clone the Repository
 
