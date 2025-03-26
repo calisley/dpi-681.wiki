@@ -1,4 +1,6 @@
-Feel free to skip ahead past any steps you already have completed! This is intended to be a guide for people with varying degrees of coding experience. 
+# Part 1: Getting Set Up
+
+Feel free to skip ahead past any steps you already have completed! This is intended to be a guide for people with varying degrees of coding experience.
 
 ## Step 1: Install Python
 
@@ -16,7 +18,7 @@ Feel free to skip ahead past any steps you already have completed! This is inten
 
 ## Step 3: Set Up an Integrated Development Environment (IDE)
 
-Personally I use/recommend VSCode. Cursor and Windsurf also serve the same function, but have Generative AI integrated in so you can talk to a Generative AI without leaving your IDE. 
+Personally I use/recommend VSCode. Cursor and Windsurf also serve the same function, but have Generative AI integrated in so you can talk to a Generative AI without leaving your IDE.
 
 - **Download VSCode:**  
   Download Visual Studio Code from [code.visualstudio.com](https://code.visualstudio.com/).
@@ -34,7 +36,89 @@ Personally I use/recommend VSCode. Cursor and Windsurf also serve the same funct
 - **If "Get Started" Is Not Available:**  
   Use the search bar at the top of the dashboard to search for "API keys" and then click on **"Create new secret key."**
 - **Important Security Note:**  
-  Once generated, your API key will be displayed only once—store it somewhere secure as you will not be able to view it again. Note: it is **crucial** you keep this safe, and do not share it with anyone. If someone else gains access to your API key, they could make millions of API requests at your expense costing you money!
+  Once generated, your API key will be displayed only once—store it somewhere secure as you will not be able to view it again. It is **crucial** you keep this safe and do not share it with anyone. If someone else gains access to your API key, they could make millions of API requests at your expense, costing you money!
 - **Billing Information:**  
   You will need to add a small amount of funds (approximately $5–$10) to your account to activate API usage.
 
+---
+
+# Part 2: Making Your First Query
+
+Now that you're all set up, it's time to run your first query using ChatGPT!
+
+## 5.1: Clone the Repository
+
+Open your terminal (or Command Prompt on Windows) and run the following command to clone the repository:
+
+`bash
+git clone https://github.com/calisley/dpi-681.git
+`
+
+This command creates a local copy of the repository on your computer.
+
+## 5.2: Install the OpenAI Package
+
+Navigate into the cloned repository directory:
+
+For Mac/Linux:
+`bash
+cd dpi-681
+`
+
+For Windows:
+`powershell
+cd dpi-681
+`
+
+Then, install the OpenAI package by running:
+
+`bash
+pip install openai
+`
+
+## 5.3: Navigate to the Correct Directory
+
+Change into the directory where your query script is located. For example, if the file is located in a subfolder named `section-1`, run:
+
+`bash
+cd section-1
+`
+
+## 5.4: Open the chat.py File in Your Code Editor
+
+Open the `chat.py` file to add your API key. There are two common methods:
+
+- **Using VSCode:**
+  - **Option A:** In your terminal (from the root directory of the cloned repo), run:
+    
+    `bash
+    code .
+    `
+    
+    Then navigate through the VSCode file explorer to open `chat.py`.
+  
+  - **Option B:** Alternatively, open your file explorer (Finder on Mac or File Explorer on Windows), locate the `chat.py` file, right-click it, and select "Open with Visual Studio Code" (or your preferred code editor).
+
+## 5.5: Add Your API Key
+
+Within `chat.py`, find the section where the API key is set (e.g., `API_KEY = "your_api_key_here"`). Replace the placeholder text with your actual OpenAI API key and save the file.
+
+## 5.6: Run Your First Query
+
+Return to your terminal, ensure you're in the directory where `chat.py` is located, and run the script:
+
+For Mac/Linux:
+`bash
+python3 chat.py
+`
+
+For Windows:
+`powershell
+python chat.py
+`
+
+If everything is set up correctly, you should now be interacting with ChatGPT through your terminal!
+
+---
+
+These instructions guide you from setting up your development environment to running your first query. Enjoy exploring and interacting with the project!
