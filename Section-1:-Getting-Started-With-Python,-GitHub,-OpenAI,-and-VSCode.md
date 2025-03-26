@@ -46,29 +46,57 @@ Personally I use/recommend VSCode. Cursor and Windsurf also serve the same funct
 
 Now that you're all set up, it's time to run your first query using ChatGPT!
 
-## 5.1: Clone the Repository
+## 5.1: Prepare Your Workspace and Clone the Repository
 
-Open your terminal (or Command Prompt on Windows) and run the following command to clone the repository:
+Before cloning the repository, create a folder on your computer called `DPI-681` to keep everything organized.
 
-`bash
-git clone https://github.com/calisley/dpi-681.git
-`
+- **Create the Folder:**  
+  - **On Mac/Linux:** Open your terminal and run:
+    
+    `bash
+    mkdir ~/DPI-681
+    `
+  
+  - **On Windows:** Open Command Prompt or PowerShell and run:
+    
+    `powershell
+    mkdir C:\DPI-681
+    `
+    
+- **Navigate to the Folder:**  
+  - **On Mac/Linux:**  
+    `bash
+    cd ~/DPI-681
+    `
+  - **On Windows:**  
+    `powershell
+    cd C:\DPI-681
+    `
+  
+- **Clone the Repository:**  
+  Now, clone the repository into your newly created folder:
+  
+  `bash
+  git clone https://github.com/calisley/dpi-681.git
+  `
 
-This command creates a local copy of the repository on your computer.
+This command creates a local copy of the repository inside your `DPI-681` folder.
 
 ## 5.2: Install the OpenAI Package
 
 Navigate into the cloned repository directory:
 
-For Mac/Linux:
-`bash
-cd dpi-681
-`
-
-For Windows:
-`powershell
-cd dpi-681
-`
+- **For Mac/Linux:**
+  
+  `bash
+  cd dpi-681
+  `
+  
+- **For Windows:**
+  
+  `powershell
+  cd dpi-681
+  `
 
 Then, install the OpenAI package by running:
 
@@ -107,15 +135,17 @@ Within `chat.py`, find the section where the API key is set (e.g., `API_KEY = "y
 
 Return to your terminal, ensure you're in the directory where `chat.py` is located, and run the script:
 
-For Mac/Linux:
-`bash
-python3 chat.py
-`
-
-For Windows:
-`powershell
-python chat.py
-`
+- **For Mac/Linux:**
+  
+  `bash
+  python3 chat.py
+  `
+  
+- **For Windows:**
+  
+  `powershell
+  python chat.py
+  `
 
 If everything is set up correctly, you should now be interacting with ChatGPT through your terminal!
 
