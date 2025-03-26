@@ -16,7 +16,9 @@ Feel free to skip ahead past any steps you already have completed! This is inten
 - **Set Up GitHub Account:**  
   Visit [github.com](https://github.com/) and sign up for an account if you don't already have one.
 
-## Step 3: Set Up an IDE (Recommended: VSCode)
+## Step 3: Set Up an Integrated Development Environment (IDE)
+
+Personally I use/recommend VSCode. Cursor and Windsurf also serve the same function, but have Generative AI integrated in so you can talk to a Generative AI without leaving your IDE. 
 
 - **Download VSCode:**  
   Download Visual Studio Code from [code.visualstudio.com](https://code.visualstudio.com/).
