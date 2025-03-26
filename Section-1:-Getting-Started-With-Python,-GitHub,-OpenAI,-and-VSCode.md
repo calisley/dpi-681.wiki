@@ -48,21 +48,21 @@ Now that you're all set up, it's time to run your first query using ChatGPT!
 
 ## 5.1: Prepare Your Workspace and Clone the Repository
 
-Before cloning the repository, create a folder on your computer called `DPI-681` to keep everything organized.
+Before cloning the repository, create a folder on your computer called `DPI-681` to keep everything organized. _Note: You do not have to make the folder in your root directory. If you make it somewhere else on your computer, replace ` ~/DPI-681` with `~/path/to/your/folder/`_
 
 - **Create the Folder:**  
   - **On Mac/Linux:** Open your terminal and run:
     
-    `bash
+    ```bash
     mkdir ~/DPI-681
-    `
+    ```
   
   - **On Windows:** Open Command Prompt or PowerShell and run:
     
-    `powershell
+    ```powershell
     mkdir C:\DPI-681
-    `
-    
+    ```
+
 - **Navigate to the Folder:**  
   - **On Mac/Linux:**  
     `bash
