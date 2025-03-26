@@ -98,9 +98,9 @@ This command creates a local copy of the repository inside your `DPI-681` folder
 
 Then, install the OpenAI package by running:
 
-`bash
+```bash
 pip install openai
-`
+```
 
 ## 5.4: Open the chat.py File in Your Code Editor
 
