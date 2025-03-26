@@ -1,5 +1,3 @@
-# Section 1: Getting Started With Python, GitHub, OpenAI, and VSCode
-
 Feel free to skip ahead past any steps you already have completed! This is intended to be a guide for people with varying degrees of coding experience. 
 
 ## Step 1: Install Python
