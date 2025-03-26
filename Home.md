@@ -1,1 +1,1 @@
-Welcome to the dpi-681 wiki!
+Welcome to the wiki for DPI-681M: The Science and Implications of Generative AI. This page is intended for newcomers and experienced developers alike. It covers the basics of installing essential tools, setting up your development environment, and provides basic scripts for starting to work with Generative AI models in Python.
