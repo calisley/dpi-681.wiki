@@ -113,7 +113,8 @@ cd section-1
 Open the `chat.py` file in your code editor. There are two common methods:
 
 - **Using VSCode:**
-  - **Option A:** In your terminal (from the root directory of the cloned repo), run:
+  - **Option 1:** Open VSCode, select "Open Folder" and find `DPI-681/dpi-681`
+  - **Option 2:** In your terminal (from the root directory of the cloned repo), run:
     
     `bash
     code .
@@ -121,7 +122,7 @@ Open the `chat.py` file in your code editor. There are two common methods:
     
     Then navigate through the VSCode file explorer to open `chat.py`.
   
-  - **Option B:** Alternatively, open your file explorer (Finder on Mac or File Explorer on Windows), locate the `chat.py` file, right-click it, and select "Open with Visual Studio Code" (or your preferred code editor).
+  - **Option 3:** Alternatively, open your file explorer (Finder on Mac or File Explorer on Windows), locate the `chat.py` file, right-click it, and select "Open with Visual Studio Code" (or your preferred code editor).
 
 ## 5.5: Add Your API Key
 
