@@ -25,3 +25,16 @@ Feel free to skip ahead past any steps you already have completed! This is inten
 - **Alternative Options:**  
   You may use any IDE or text editor you prefer, but VSCode is highly recommended for its integrated features.
 
+## Step 4: Get an OpenAI API Key
+
+- **Sign Up for OpenAI:**  
+  Visit [OpenAI](https://platform.openai.com/signup) to create an account.
+- **Get Started:**  
+  Once logged in, follow the on-screen instructions or click **"Get Started"** to begin the process of generating an API key.
+- **If "Get Started" Is Not Available:**  
+  Use the search bar at the top of the dashboard to search for "API keys" and then click on **"Create new secret key."**
+- **Important Security Note:**  
+  Once generated, your API key will be displayed only once—store it somewhere secure as you will not be able to view it again. Note: it is **crucial** you keep this safe, and do not share it with anyone. If someone else gains access to your API key, they could make millions of API requests at your expense costing you money!
+- **Billing Information:**  
+  You will need to add a small amount of funds (approximately $5–$10) to your account to activate API usage.
+
