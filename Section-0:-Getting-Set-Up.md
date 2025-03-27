@@ -19,7 +19,8 @@ Feel free to skip ahead past any steps you already have completed! This is inten
     ```powershell
     python --version
     ```
- 
+If you run into any errors, there was likely an issue adding Python to your `PATH`. If so, consult [this guide](https://phoenixnap.com/kb/add-python-to-path) or ChatGPT for a solution. 
+
 ## Step 2: Install Git & Create a GitHub Account
 
 - **Download Git:**  
@@ -29,7 +30,7 @@ Feel free to skip ahead past any steps you already have completed! This is inten
 
 ## Step 3: Set Up an Integrated Development Environment (IDE)
 
-Personally I use/recommend VSCode. Cursor and Windsurf also serve the same function, but have Generative AI integrated in so you can talk to a Generative AI without leaving your IDE.
+Personally I use/recommend VSCode. Cursor and Windsurf also serve the same function, but have Generative AI integrated in so you can talk to a Generative AI without leaving your IDE. These IDEs make vibe coding much easier, but their free tier service is less than ideal.
 
 - **Download VSCode:**  
   Download Visual Studio Code from [code.visualstudio.com](https://code.visualstudio.com/).
@@ -47,7 +48,7 @@ Personally I use/recommend VSCode. Cursor and Windsurf also serve the same funct
   Once generated, your API key will be displayed only once—store it somewhere secure as you will not be able to view it again. It is **crucial** you keep this safe and do not share it with anyone. If someone else gains access to your API key, they could make millions of API requests at your expense, costing you money!
 
 
-- **Billing Information:**  
-  You will need to add a small amount of funds (approximately $5–$10) to your account to activate API usage.
+- **Important: Billing Information:**  
+  You will need to add a small amount of funds (approximately $5–$10) to your account to activate API usage. **If this is a barrier for your participation in the section, please reach out to Professor Svoronos.**
 
 ---
