@@ -51,7 +51,7 @@ Personally I use/recommend VSCode. Cursor and Windsurf also serve the same funct
 - **Important: Billing Information:**  
   You will need to add a small amount of funds (approximately $5–$10) to your account to activate API usage. **If this is a barrier for your participation in the section, please reach out to Professor Svoronos.**
 
-## 5.1: Prepare Your Workspace and Clone the Repository
+## Step 5: Prepare Your Workspace and Clone the Repository
 
 Next, create a folder on your computer called `DPI-681` to keep everything organized. _Note: You do not have to make the folder in your root directory. If you make it somewhere else on your computer, replace ` ~/DPI-681` with `~/path/to/your/folder/`_
 
@@ -99,12 +99,17 @@ Next, create a folder on your computer called `DPI-681` to keep everything organ
   cd dpi-681
   ```
 
-## 5.2: Install the OpenAI Package
+## Step 6: Install the OpenAI Package
 
 Finally, install the OpenAI package by running:
 
 ```bash
 pip install openai
+```
+
+Some other packages you may find useful include `numpy`, `pandas`, and `matplotlib`. Not necessary for section, but useful for data handling and visualization. To install, similarly run 
+```bash
+pip install [package_name]
 ```
 
 ---
