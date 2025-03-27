@@ -1,5 +1,6 @@
 # Part 1: ChatGPT Clone
 
+## Open VSCode and the `chat.py` file
 If you've properly completed the setup from Section 0, you should have a folder called `section-1` in your `DPI-681/dpi-681` folder. Find that folder, and open the `chat.py` file in your code editor. You can do this a few ways, including:
 
 - **Using VSCode:**
