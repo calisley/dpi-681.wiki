@@ -52,3 +52,5 @@ Personally I use/recommend VSCode. Cursor and Windsurf also serve the same funct
   You will need to add a small amount of funds (approximately $5–$10) to your account to activate API usage. **If this is a barrier for your participation in the section, please reach out to Professor Svoronos.**
 
 ---
+
+That's it for now! Feel free to poke around in your IDE, create a Python file yourself, or even get started vibe coding! See you all tomorrow.
