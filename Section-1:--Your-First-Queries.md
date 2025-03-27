@@ -8,9 +8,9 @@ If you've properly completed the setup from Section 0, you should have a folder 
   - **Option 2:** Alternatively, open your file explorer (Finder on Mac or File Explorer on Windows), locate the `chat.py` file, right-click it, and select "Open with Visual Studio Code" (or your preferred code editor).
   - **Option 3 (stylish, but no real benefit):** In your terminal (from the root directory of the cloned repo), run:
     
-    `bash
+    ```bash
     code .
-    `
+    ```
     And similarly click on `chat.py` in VSCode's file explorer.
   
 ## Add Your API Key
