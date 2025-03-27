@@ -1,6 +1,3 @@
-
-# Part 2: Making Your First Query
-
 Now that you're all set up, it's time to run your first query using the OpenAI API!
 
 ## 5.1: Prepare Your Workspace and Clone the Repository
