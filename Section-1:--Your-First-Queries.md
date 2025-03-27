@@ -24,7 +24,7 @@ OPENAI_API_KEY = ""  # Replace with your actual API key
 
 Replace the placeholder text with your actual OpenAI API key (the one you generated in `Section 0`) and save the file. If you lost it, refer back to [Section 0 Step 4.](https://github.com/calisley/dpi-681/wiki/Section-0:-Getting-Set-Up)
 
-## 5.6: Talk to ChatGPT from the Command Line. 
+## Talk to ChatGPT from the Command Line. 
 
 Open up terminal or powershell, ensure you're in the directory where `chat.py` is located. This should be `DPI-681/dpi-681/section-1/`. As a reminder, to get there, run 
 
@@ -51,6 +51,10 @@ And then finally run the script:
   ```
 
 If everything is set up correctly, you should now be interacting with ChatGPT through your terminal!
+
+## (Optional) Tweak the system prompt
+
+On line `13` you should see a variable called `SYSTEM_PROMPT` with a `string` next to it, telling the model what to do. Feel free to play around with these instructions and see what you find!
 
 ---
 
