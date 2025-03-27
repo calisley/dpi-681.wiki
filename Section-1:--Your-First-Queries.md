@@ -73,6 +73,17 @@ In this exercise, you will use generative AI to create and expand code for a pol
 - **Extend and Apply to Policy Applications:**  
   Adapt the generated content to explore topics such as policy memos, summaries, debates, or narratives.
 
+## Instructions
+
+1. **Use Generative AI as Your Primary Coder:**  
+   Use your favorite LLM for assistance in generating new code or expanding on the provided example. If you don't understand the Python code that is being generated **that's okay!** (for now.) The goal is not to understand everything but to get experience using Generative AI to code.
+2. **Expand and Modify:**  
+   Enhance the code to add features or alter functionality to better address a policy issue of your choice.
+3. **Experiment:**  
+   There is no single correct solution. The focus is on exploring creative ways to use AI-generated code for policy applications.
+4. **Timeframe:**  
+   We will work on this until there are about 5-10 minutes left in section. Please be ready to share what you came up with!
+
 ## Suggested Starting Points
 
 - **Policy-Themed Haiku or Poem Generator: (easy)**  
@@ -116,17 +127,6 @@ In this exercise, you will use generative AI to create and expand code for a pol
   ]
   ```
   To expand this you set up two different agents, each with their own set of "opinions" or "beliefs" and pit them against each other in a debate. Further, you could have _another_ bot then analyze the text to see who is more convincing, and why!  
-
-## Instructions
-
-1. **Use Generative AI as Your Co-Coder:**  
-   Ask your AI tool for assistance in generating new code or expanding on the provided example.
-2. **Expand and Modify:**  
-   Enhance the code to add features or alter functionality to better address a policy issue of your choice.
-3. **Experiment:**  
-   There is no single correct solution. The focus is on exploring creative ways to use AI-generated code for policy applications.
-4. **Timeframe:**  
-   We will work on this until there are about 5-10 minutes left in section. Please be ready to share what you came up with!
 
 ## Reporting
 
