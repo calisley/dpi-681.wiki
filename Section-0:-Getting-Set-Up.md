@@ -51,6 +51,62 @@ Personally I use/recommend VSCode. Cursor and Windsurf also serve the same funct
 - **Important: Billing Information:**  
   You will need to add a small amount of funds (approximately $5–$10) to your account to activate API usage. **If this is a barrier for your participation in the section, please reach out to Professor Svoronos.**
 
+## 5.1: Prepare Your Workspace and Clone the Repository
+
+Next, create a folder on your computer called `DPI-681` to keep everything organized. _Note: You do not have to make the folder in your root directory. If you make it somewhere else on your computer, replace ` ~/DPI-681` with `~/path/to/your/folder/`_
+
+- **Create the Folder:**  
+  - **On Mac/Linux:** Open your terminal and run:
+    
+    ```bash
+    mkdir ~/DPI-681
+    ```
+  
+  - **On Windows:** Open Command Prompt or PowerShell and run:
+    
+    ```powershell
+    mkdir C:\DPI-681
+    ```
+
+- **Navigate to the Folder:**  
+  - **On Mac/Linux:**  
+    ```bash
+    cd ~/DPI-681
+    ```
+  - **On Windows:**  
+   ```powershell
+    cd C:\DPI-681
+    ```
+  
+- **"Clone" the Repository:**  
+  Now, clone this repository into your newly created folder:
+  
+  ```bash
+  git clone https://github.com/calisley/dpi-681.git
+  ```
+
+"Cloning" creates a local copy of the repository inside your `DPI-681` folder. Finally, navigate into the cloned repository directory:
+
+- **For Mac/Linux:**
+  
+ ```bash
+  cd dpi-681
+  ```
+  
+- **For Windows:**
+  
+  ```powershell
+  cd dpi-681
+  ```
+
+## 5.2: Install the OpenAI Package
+
+Finally, install the OpenAI package by running:
+
+```bash
+pip install openai
+```
+
 ---
 
-That's it for now! Feel free to poke around in your IDE, create a Python file yourself, or even get started vibe coding! See you all tomorrow.
+That's it for now! You're ready for Section 1.Feel free to poke around in your IDE, create a Python file yourself, or even get started vibe coding! See you all tomorrow.
