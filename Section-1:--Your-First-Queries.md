@@ -13,6 +13,8 @@ If you've properly completed the setup from Section 0, you should have a folder 
     ```
     And similarly click on `chat.py` in VSCode's file explorer.
   
+**Note: This script far more complicated than what we'll be normally doing. I'm just using it as an illustrative exercise. If you would like to understand more about what's going on, don't hesitate to reach out.**
+
 ## Add Your API Key
 
 Within `chat.py`, find line `11`, where it says 
