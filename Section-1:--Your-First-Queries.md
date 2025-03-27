@@ -60,4 +60,76 @@ On line `13` you should see a variable called `SYSTEM_PROMPT` with a `string` ne
 
 ---
 
-From here, you should be completely set up in your development environment and running your first query. Enjoy exploring and interacting with the API!
+# Part 2: Policy Vibe-Coding Challenge
+
+In this exercise, you will use generative AI to create and expand code for a policy application. Building on the code provided in `example.py`, you are encouraged to leverage AI-generated code as a starting point and extend it to address a policy issue of interest. This activity is designed to give you practical, hands-on experience with coding and API interaction.
+
+## Objectives
+
+- **Utilize Generative AI:**  
+  Use a generative AI tool to help generate code snippets and ideas.
+- **Extend the Base Code:**  
+  Expand the provided example beyond generating a simple haiku.
+- **Extend and Apply to Policy Applications:**  
+  Adapt the generated content to explore topics such as policy memos, summaries, debates, or narratives.
+
+## Suggested Starting Points
+
+- **Policy-Themed Haiku or Poem Generator: (easy)**  
+  Modify the prompt to generate a haiku, poem, or short narrative about a specific policy issue (e.g., climate change, public health, housing policy).  
+  ```python
+  messages=[{
+      "role": "user",
+      "content": "Write a haiku about the challenges of urban housing policy."
+  }]
+  ```
+
+- **Policy Summary Bot: (medium)**  
+  Create a tool that takes a policy text or issue and generates a concise summary or creative policy recommendation. Your prompt might look like this:
+  ```python
+  messages=[{
+      "role": "user",
+      "content": "Summarize the main policy challenges in affordable housing and suggest a creative solution."
+  }]
+  ```
+  But think about how you might feed the document you want to analyze into the model. Maybe multiple documents?
+
+- **Interactive Issue of Interest Chat: (hard)**  
+  Develop a command-line interface that accepts a policy issue from the user and returns a creative narrative or analysis. (HINT: You may want to steal some code from `chat.py`). 
+  ```python
+  user_input = input("Enter a policy issue of interest: ")
+  completion = client.chat.completions.create(
+      model="gpt-4o",
+      messages=[{
+          "role": "user",
+          "content": f"Discuss the policy implications of {user_input} in a creative and engaging manner."
+      }]
+  )
+  print(completion.choices[0].message.content)
+  ```
+
+- **Debate Simulator: (ranges from easy to hard)**  
+  Use the AI to simulate a brief debate by generating arguments both for and against a specific policy.  
+  ```python
+  messages=[
+      {"role": "user", "content": "Provide one argument in favor of and one argument against universal basic income."}
+  ]
+  ```
+  To expand this you set up two different agents, each with their own set of "opinions" or "beliefs" and pit them against each other in a debate. Further, you could have _another_ bot then analyze the text to see who is more convincing, and why!  
+
+## Instructions
+
+1. **Use Generative AI as Your Co-Coder:**  
+   Ask your AI tool for assistance in generating new code or expanding on the provided example.
+2. **Expand and Modify:**  
+   Enhance the code to add features or alter functionality to better address a policy issue of your choice.
+3. **Experiment:**  
+   There is no single correct solution. The focus is on exploring creative ways to use AI-generated code for policy applications.
+4. **Timeframe:**  
+   We will work on this until there are about 5-10 minutes left in section. Please be ready to share what you came up with!
+
+## Reporting
+
+At the end of the session, we will reconvene to discuss your approaches and share insights. Be prepared to briefly explain your application, the policy issue you addressed, and any interesting challenges or discoveries.
+
+Happy coding!
