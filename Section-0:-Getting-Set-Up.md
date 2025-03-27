@@ -1,1 +1,53 @@
-a
+Feel free to skip ahead past any steps you already have completed! This is intended to be a guide for people with varying degrees of coding experience.
+
+## Step 1: Install Python
+
+- **Download Python:**  
+  Visit [python.org/downloads](https://www.python.org/downloads/) and download the latest version for your operating system.
+- **Installation:**  
+  Follow the installation instructions provided on the website. Ensure that you add Python to your system's PATH if prompted during installation.
+- **Verify Installation:**  
+  After installation, open your terminal (Command Prompt or PowerShell on Windows, Terminal on macOS/Linux) and run the following command to check the installed Python version:
+ - **On Mac/Linux:** Open your terminal and run:
+    
+    ```bash
+    python3 --version
+    ```
+  
+  - **On Windows:** Open Command Prompt or PowerShell and run:
+    
+    ```powershell
+    python --version
+    ```
+ 
+## Step 2: Install Git & Create a GitHub Account
+
+- **Download Git:**  
+  Get Git from [git-scm.com/downloads](https://git-scm.com/downloads). Use the guided installer to complete the setup.
+- **Set Up GitHub Account:**  
+  Visit [github.com](https://github.com/) and sign up for an account if you don't already have one.
+
+## Step 3: Set Up an Integrated Development Environment (IDE)
+
+Personally I use/recommend VSCode. Cursor and Windsurf also serve the same function, but have Generative AI integrated in so you can talk to a Generative AI without leaving your IDE.
+
+- **Download VSCode:**  
+  Download Visual Studio Code from [code.visualstudio.com](https://code.visualstudio.com/).
+- **Install Python Extensions in VSCode:**  
+  Once installed, open VSCode and navigate to the Extensions pane. Search for "Python" and install the Python extension to enable IntelliSense, debugging, and code navigation.
+- **Alternative Options:**  
+  You may use any IDE or text editor you prefer, but VSCode is highly recommended for its integrated features.
+
+## Step 4: Get an OpenAI API Key
+
+- **Sign Up for OpenAI and get started:**  
+  Visit [OpenAI](https://platform.openai.com/signup) to create an account. Once logged in, follow the on-screen instructions or click **"Get Started"** to begin the process of generating an API key. If "Get Started" is not available, use the search bar at the top of the dashboard to search for "API keys" and then click on **"Create new secret key."**
+- If you lose your key, no problem! You can always generate another one for free. 
+- **Important Security Note:**  
+  Once generated, your API key will be displayed only once—store it somewhere secure as you will not be able to view it again. It is **crucial** you keep this safe and do not share it with anyone. If someone else gains access to your API key, they could make millions of API requests at your expense, costing you money!
+
+
+- **Billing Information:**  
+  You will need to add a small amount of funds (approximately $5–$10) to your account to activate API usage.
+
+---
