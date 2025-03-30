@@ -60,7 +60,7 @@ On line `13` you should see a variable called `SYSTEM_PROMPT` with a `string` ne
 
 ---
 
-# Part 2: Policy Vibe-Coding Challenge
+# Part 2: Vibe-Coding Challenge
 
 In this exercise, you will use generative AI to create and expand code for a policy application. Building on the code provided in `example.py`, you are encouraged to leverage AI-generated code as a starting point and extend it to address a policy issue of interest. This activity is designed to give you practical, hands-on experience with coding and API interaction.
 
