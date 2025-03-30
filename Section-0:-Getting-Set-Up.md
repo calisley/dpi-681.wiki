@@ -216,10 +216,12 @@ Assuming you have completed the above steps, you are now ready to run your first
      Type the following command to run the script and then press Enter:
      - **On Mac/Linux:**  
        ```bash 
-       python3 get_password.py```
+       python3 get_password.py
+       ```
      - **On Windows:**  
        ```bash 
-       python get_password.py```
+       python get_password.py
+       ```
    - **What Happens Next:**  
      This command tells your computer to launch the Python interpreter and execute the code in `get_password.py`. Every time you want to run a Python file, you'll use a similar command in the terminal.
 
