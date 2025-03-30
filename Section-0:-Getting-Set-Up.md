@@ -191,7 +191,7 @@ Open up terminal (again!).
 You may run into problems running this command if you installed Python using `brew` on Mac. Handling them appropriately is beyond the scope of this class. You should be able to resolve the error by copy pasting the error into ChatGPT, and asking it to "force install" the package. Your first taste of vibe coding!
 
 ---
-### Pre-section Activity: Getting your section password!
+## Pre-section Activity: Getting your section password!
 
 Assuming you have completed the above steps, you are now ready to run your first Python script and get your section password! 
 
