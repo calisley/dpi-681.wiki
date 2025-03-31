@@ -184,9 +184,16 @@ Open up terminal (again!).
    
 2. **Other Useful Packages:**  
    You might also find packages like `numpy`, `pandas`, and `matplotlib` useful. Install them by running:  
-   ```bash
-   pip(3) install [package_name]
-   ```
+     - **For Mac/Linux:**  
+     ```bash
+     pip3 install [package name]
+     ```
+     
+   - **For Windows:**  
+     Open your Command Prompt (instructions provided below) and run:  
+     ```bash
+     pip install [package name]
+     ```
 
 You may run into problems running this command if you installed Python using `brew` on Mac. Handling them appropriately is beyond the scope of this class. You should be able to resolve the error by copy pasting the error into ChatGPT, and asking it to "force install" the package. Your first taste of vibe coding!
 
