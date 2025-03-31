@@ -91,11 +91,15 @@ Before moving on to Step 1, be sure you are comfortable navigating your computer
 3. **Once again, restart your terminal and verify your git installation:** 
    - **For Mac/Linux:**  
      Open your Terminal application and run:  
-     `git --version`
+     ```
+     git --version
+     ```
      
    - **For Windows:**  
      Open your Command Prompt and run:  
-     `git --version`
+     ```
+     git --version
+     ```
 
 ---
 
@@ -137,19 +141,27 @@ Open up terminal (again!).
    Create a folder on your computer called `DPI-681` to keep everything organized.
    - **On Mac/Linux:**  
      Open your Terminal (see below) and run:  
-     `mkdir DPI-681`
+     ```bash
+     mkdir DPI-681
+     ```
      
    - **On Windows:**  
      Open your Command Prompt (see below) and run:  
-     `mkdir DPI-681`
+     ```bash
+     mkdir DPI-681
+     ```
 
 2. **Navigate into the folder:**  
    You should know how to do this if you've completed step 0. As a reminder, you can run: 
    - **On Mac/Linux:**  
-     `cd DPI-681`
+     ```bash
+     cd DPI-681
+     ```
      
    - **On Windows:**  
-     `cd CDPI-681`
+     ```bash
+     cd DPI-681
+     ```
 
 3. **Clone the Repository:**  
    'Clone' the repository into your newly created folder:  
@@ -160,10 +172,14 @@ Open up terminal (again!).
    'Cloning' will create a local copy of the repository. Then, navigate into the cloned directory:
 
    - **On Mac/Linux:**  
-     `cd dpi-681`
+     ```bash
+     cd dpi-681
+     ```
      
    - **On Windows:**  
-     `cd dpi-681`
+     ```bash
+     cd dpi-681
+     ```
 
 ---
 
