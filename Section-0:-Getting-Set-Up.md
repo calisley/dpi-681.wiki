@@ -216,7 +216,7 @@ You may run into problems running this command if you installed Python using `br
 ---
 # Pre-section Activity: Getting your section password!
 
-**If you have not already, complete the steps above.** You are now ready to run your first Python script and get your section password! 
+**If you have not already, complete the steps above.** You are now ready to run your first Python script and get your section password!  
 
 ## Steps to Run the File:
 
