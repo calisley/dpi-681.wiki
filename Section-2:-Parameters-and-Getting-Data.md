@@ -31,7 +31,7 @@ with open('./section-2/article.txt', 'r', encoding='utf-8') as file:
     article_content = file.read()
 ```
 - **Chat Completion Request:** It sends the article to the OpenAI model to generate a JSON representation. You should be familiar with what this looks like. 
-- **Parsing the Response:** The JSON output is parsed and pretty-printed. This is beyond our scope, but if you're interested the `try` `catch` logic prevents any errors that may arise from trying to convert the response to JSON from breaking the script.
+- **Parsing the Response:** The JSON output is parsed and pretty-printed. This is beyond our scope, but if you're interested the `try` `except` logic prevents any errors that may arise from trying to convert the response to JSON from breaking the script.
 
 ```python
 try:
