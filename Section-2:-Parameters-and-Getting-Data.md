@@ -61,7 +61,7 @@ completion = client.chat.completions.create(
     model="gpt-4o",  # or the appropriate model
     messages=[
         {"role": "system", "content": system_prompt},
-        {"role": "user", "content": "Provide a JSON representation of this article:\n" + article_content}
+        {"role": "user", "content": "Analyze the article as instructed:\n" + article_content}
     ],
     # You can also adjust additional parameters here if needed
 )
