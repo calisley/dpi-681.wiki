@@ -31,16 +31,7 @@ with open('./section-2/article.txt', 'r', encoding='utf-8') as file:
     article_content = file.read()
 ```
 - **Chat Completion Request:** It sends the article to the OpenAI model to generate a JSON representation. You should be familiar with what this looks like. 
-- **Parsing the Response:** The JSON output is parsed and pretty-printed. This is beyond our scope, but if you're interested the `try` `except` logic prevents any errors that may arise from trying to convert the response to JSON from breaking the script.
 
-```python
-try:
-    analysis_result = json.loads(response_content)  # Convert response to JSON
-    print(json.dumps(analysis_result, indent=4))  # Pretty-print the JSON
-except json.JSONDecodeError:
-    print("Failed to decode the response as JSON. Here is the raw response:")
-    print(response_content)
-```
 ### System vs. User Prompts
 
 - **System Prompt:** Defines the behavior of the LLM prior to generating the response. A good place to tell the model (for example) "You always return JSON objects.
@@ -52,24 +43,12 @@ except json.JSONDecodeError:
 
 ## 3. Prompt Engineering
 
-### Setting the Goal
-
-The goal is to have the model analyze the article and return a JSON object that represents its structure. For example, you might expect sections like "title," "summary," "key points," or "sections" depending on the article's content.
-
-### Example System Prompt
-
 Leverage the skills we learned in class this week to customize the system prompt to clearly define what you expect in the output. For instance:
 
 ```python
 system_prompt = """
-You are an expert content analyzer. Your task is to analyze the given article and return a JSON object representing its structure. 
-The JSON should include:
-- title: The main title of the article.
-- summary: A brief summary of the content.
-- sections: An array of objects, each representing a section of the article with the following keys:
-    - heading: The section heading.
-    - content: The main content of the section.
-Make sure the output is valid JSON.
+You are an expert content analyzer. Your task is to read the given article and return a classification of the article's political slant from the choices
+"left" "neutral" and "right". 
 """
 ```
 
@@ -88,7 +67,7 @@ completion = client.chat.completions.create(
 )
 ```
 
-*Tip: The clearer your instructions in the system prompt, the better the output will match your desired JSON structure.*
+*Tip: The clearer your instructions in the system prompt, the better your data will be!*
 
 ---
 
@@ -104,7 +83,7 @@ completion = client.chat.completions.create(
 - **Test the Script:** Run your script and examine the JSON output. If it’s not as expected, adjust the system prompt or parameters.
 - **Iterate:** Experiment with different prompts and settings until the JSON structure aligns with your needs.
 
-*Hint: Small tweaks in the prompt wording can make a **big ** difference in the output.*
+*Note! Small tweaks in the prompt wording can make a **big ** difference in the output.*
 
 ---
 
