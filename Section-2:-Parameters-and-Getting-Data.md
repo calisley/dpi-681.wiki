@@ -2,6 +2,14 @@
 
 The goal of this activity is to get you comfortable with using prompt engineering in your code and working with JSON output. If you get stuck, try asking ChatGPT first! It will likely give you a faster response than I can. 
 
+## Getting New Code
+
+At the start of every section, we need to update our code bases with new files I have created. To do so, open your `dpi-681` folder in terminal and run
+
+```bash
+git pull
+```
+
 ---
 
 ## 1. Setting Up Your API Key
