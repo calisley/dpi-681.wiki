@@ -230,7 +230,7 @@ You may run into problems running this command if you installed Python using `br
    This ensures you will have the files necessary for completing this pre-section assignment. 
 
 2. **Navigate to the File’s Directory: (challenge 1)**
-   - There will now be multiple folders in your `dpi-681` folder. Navigate into `pre-section. If you are having trouble doing so or can't find the folder, refer to the instructions above. 
+   - There will now be multiple folders in your `dpi-681` folder. Navigate into `pre-section`. If you are having trouble doing so or can't find the folder, refer to the instructions above. 
 3. **Run the Python File: (challenge 2)**
    Running a Python script is a fundamental skill that you'll use for every project. Here’s how:
    - **Open Your Terminal:**  
