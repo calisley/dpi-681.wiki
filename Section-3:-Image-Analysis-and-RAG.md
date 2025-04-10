@@ -9,7 +9,7 @@ As a reminder, open terminal in the dpi-681 folder like we did together at the s
 ## Activity Overview
 
 ### What You'll Do
-In this activity, we will work with the `section-3/bulk_image_analysis.py`. Our goal is to learn how to query the OpenAI API with both text and image inputs. Your task is to try and uncover where the images are sourced from by asking the model questions about the group of images. 
+In this activity, we will work with the `section-3/bulk_image_analysis.py`. Our goal is to learn how to query the OpenAI API with both text and image inputs. I've compiled a small dataset of famous photos from the past year or two. Your task is to try and uncover what the images are!
 
 To begin, lets change into the section 3 directory, as a reminder, that is `cd section-3`. Your terminal should look like this:
 
