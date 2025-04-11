@@ -171,7 +171,7 @@ print("Image analysis complete. Results saved to images_analysis_results.csv")
 
 ---
 
-# Activity 2 — Legal Assistant with RAG (`rag_legal_chat.py`)
+# Activity 2 — Legal Assistant with RAG (`rag_example.py`)
 
 > **Important:** Ensure you've placed your API key in the script at the top where `client = "YOUR API KEY HERE"` is defined. This script requires that you have already built the FAISS index and metadata file; if these files are missing, build the vector database first.
 
