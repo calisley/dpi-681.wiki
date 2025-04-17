@@ -98,11 +98,14 @@ But feel free to choose something else — star ratings, image URLs, or links to
 
 Right-click on the element you're interested in and select **Inspect**. Your browser’s developer tools will open, showing the HTML structure of the site.
 
-Find the HTML tag and class name that wraps around the content you want. For example, a book title might be in a `<h3>` tag, and the price in a `<p>` tag with class `price_color`.
+<img width="200" alt="Screenshot 2025-04-17 at 3 59 12 PM" src="https://github.com/user-attachments/assets/1f2f7fb1-dcb7-4d61-b452-a90b6689fc90" />
 
-You’ll need this info for your scraper to know where to look.
+Find the HTML tag and class name that wraps around the content you want. For example, a book title might be in a `<h3>` tag, and the price in a `<p>` tag with class `price_color`. If you want to extract multiple details about that object, look for the tags that wrap that object. In our example, I want to extract title and price, so I find:
 
-*(We'll add a screenshot of this step in the final version)*
+
+<img width="598" alt="Screenshot 2025-04-17 at 4 01 06 PM" src="https://github.com/user-attachments/assets/9ef7e7fd-0443-4912-850c-1fb29dc42ab8" />
+
+You’ll need this info for your scraper to know where to look. Copy the "Outer HTML" (Right click-> copy -> outer HTML) and paste that into your ChatGPT prompt.
 
 ---
 
@@ -114,19 +117,48 @@ You’ll need to tell it:
 
 - The website URL
 - What content you want to extract
-- Any details from the “Inspect Element” step
+- Your "Outer HTML"
 
 Example prompt:
 
-> “Can you help me write a Python web scraper using requests and BeautifulSoup that extracts all book titles and prices from https://books.toscrape.com/?”
+> I am building a webscraper of https://books.toscrape.com/ in Python using requests and BeautifulSoup. I have identified the following items I want to scrape from the website, which are the title and price of a given book. Can you build me a webscraper that prints out a list of books with their prices?
+> These both lie in tags like this:
+```html
+<article class="product_pod">
+    <div class="image_container">
+        <a href="catalogue/a-light-in-the-attic_1000/index.html">
+            <img src="media/cache/2c/da/2cdad67c44b002e7ead0cc35693c0e8b.jpg" 
+                 alt="A Light in the Attic" 
+                 class="thumbnail">
+        </a>
+    </div>
 
-*(We'll insert a quote or image of this example in the final version)*
+    <h3>
+        <a href="catalogue/a-light-in-the-attic_1000/index.html" 
+           title="A Light in the Attic">A Light in the ...</a>
+    </h3>
+
+    <div class="product_price">
+        <p class="price_color">£51.77</p>
+        ...
+    </div>
+</article>
+```
 
 ---
 
 ### Step 5: Run the Code and Debug
 
-Copy the code ChatGPT gives you into your code editor and run it.
+Copy the code ChatGPT gives you into your code editor and run it. Save the file in your `section-4` folder, then run it. As a reminder, that should be 
+- **Windows**:  
+  ```bash
+  python section-4/your_script_name.py
+  ```
+
+- **Mac/Linux**:  
+  ```bash
+  python3 section-4/your_script_name.py
+   ```
 
 Most likely, it won’t work perfectly on the first try — and that’s completely normal. Look at the error message, paste it into ChatGPT, and ask for help resolving it.
 
