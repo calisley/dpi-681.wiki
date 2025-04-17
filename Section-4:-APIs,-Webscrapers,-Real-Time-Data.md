@@ -258,7 +258,6 @@ The script first fetches the articles:
 ```python
  articles_df = fetch_articles(TOPIC, GUARDIAN_API_KEY) 
 ```
-ChatGPT said:
 
 Then  
 
