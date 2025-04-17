@@ -181,3 +181,131 @@ Once your code is working, decide how you want to see your results:
 Either way, by the end of this activity, you’ll have a working web scraper tailored to your interests — and the skills to iterate on it whenever the website structure changes.
 
 ---
+
+## Activity: Explaining a Real-Time News Q&A Script
+
+This script lets you ask questions about recent news stories on any topic. It pulls articles from The Guardian and uses OpenAI’s GPT model to generate a custom response based on your query.
+
+**Before you begin:**  
+Make sure you’ve already followed the earlier instructions on how to get your **Guardian API key** and your **OpenAI API key**. You'll need both to run this script.
+
+---
+
+### Chunk-by-Chunk Explanation
+
+---
+
+### 1. Imports
+```python
+ import requests   
+ import pandas as pd   
+ from openai import OpenAI   
+```
+
+These are the required libraries:
+-  `requests`  to make HTTP requests to the Guardian API
+-  `pandas`  to handle and format article data
+-  `openai`  to send prompts to a GPT model
+
+---
+
+### 2. User-Editable Settings
+```python
+ TOPIC = "american politics"   
+ OPENAI_API_KEY = ""   
+ GUARDIAN_API_KEY = ""   
+```
+-  `TOPIC`  is what you want the script to search for (you can change this).
+- You’ll paste in your API keys to access both the Guardian and OpenAI APIs.
+
+---
+
+### 3. OpenAI Setup
+```python
+client = OpenAI(api_key=OPENAI_API_KEY)   
+```
+This creates an authenticated OpenAI client for making GPT model requests.
+
+---
+
+### 4. Fetch Articles Function
+```python
+ def fetch_articles(topic, api_key, num_articles=5):   
+```
+
+This function pulls a few recent Guardian articles and extracts:
+- The title ( webTitle )
+- The URL ( webUrl )
+- The first non-empty paragraph from the full article text ( bodyText )
+
+The function returns a  `pandas`  DataFrame with one row per article.
+
+---
+
+### 5. Ask the User a Question
+```python
+ user_question = input(f"What do you want to know about current events in \"{TOPIC}\"?\n")   
+```
+This prompts the user to ask a custom question about the topic. For example:
+- "What are the major arguments being made?"
+- "Are these articles optimistic or pessimistic?"
+
+---
+
+### 6. Build a Prompt and Call OpenAI
+
+The script first fetches the articles:
+```python
+ articles_df = fetch_articles(TOPIC, GUARDIAN_API_KEY) 
+```
+ChatGPT said:
+
+Then  
+
+Title: [article title]  
+Link: [article URL]  
+Summary: [first paragraph]  
+
+All summaries are combined with the user’s question and sent to the OpenAI API:
+
+```python
+client.chat.completions.create(  
+    model="gpt-4o",  
+    messages=[  
+        {"role": "system", "content": "You are an expert news analyst."},  
+        {"role": "user", "content": full_prompt}  
+    ]  
+)
+```  
+
+Finally, the script prints the model’s response.
+
+---
+
+### 7. Example Output
+
+If your topic was  "climate change"  and you asked:
+
+> "What do these articles suggest about how governments are responding?"
+
+The model might summarize and synthesize points across all the recent articles it was given.
+
+---
+
+## Next Steps: From Prompting to Retrieval-Augmented Generation (RAG)
+
+Want to take this further? Here’s how you could turn this into a **RAG** (Retrieval-Augmented Generation) system.
+
+### Ideas for Expansion:
+
+- Store full article texts in a vector database (like FAISS or Chroma)
+- Use  openai.embeddings.create()  to embed each article
+- When the user asks a question, retrieve the top-k relevant articles by semantic similarity
+- Send only those results to GPT for summarization
+
+This would allow for:
+- Larger collections of articles
+- Smarter relevance matching (not just keyword search)
+- Reusable and faster retrieval of context
+
+
