@@ -43,6 +43,13 @@ Tesseract is the OCR engine used by `pytesseract`. Install it based on your oper
 
     <img width="570" alt="Screenshot 2025-04-23 at 11 07 40 PM" src="https://github.com/user-attachments/assets/fe258359-a01e-4241-b127-74f56f6b230f" />
 
+    Then, install `tesseract` (for OCR) and `poppler` (for image to PDF conversion) 
+
+    ```bash
+    brew install tesseract
+    brew install poppler
+    ```
+
 - **Windows:**
   - **Download the Installer:**  
     Visit the [Tesseract at UB Mannheim](https://github.com/UB-Mannheim/tesseract/wiki) page to download the Windows installer.
