@@ -81,3 +81,104 @@ Tesseract is the OCR engine used by `pytesseract`. Install it based on your oper
 
 4. **Review the Output:**  
    The script will process the `tealbook.pdf` file (which should be located in the `section-5` folder) and display the extracted text in your terminal. We will talk through ways to make this more useful. 
+
+
+--- 
+# Tool Calling with the Weather Bot
+
+Now that you've practiced extracting structured information from documents, we can start building intelligent tools that interact with live data. This example shows how to use OpenAI's `function calling` feature to make an AI assistant that can look up the weather based on the user's request. 
+
+---
+
+## What This Script Does (`section-5/weather_agent.py`)
+
+This Python script demonstrates how to use OpenAI’s `tool calling` feature to create an intelligent assistant that:
+
+1. **Accepts a natural language query from the user** — such as _“What’s the temperature in Boston right now?”_
+
+2. **Decides whether to call a tool** — in this case, a tool named `get_weather` that can look up the current temperature using latitude and longitude.
+
+3. **Automatically extracts the arguments** the tool needs — like `"latitude": "42.36", "longitude": "-71.06"` — using the LLM’s understanding of the user’s intent.
+
+4. **Calls your custom function `get_weather()`** — which uses the Open-Meteo API to retrieve real-time weather data.
+
+5. **Returns the weather result to the model**, so it can incorporate it into a complete and natural-sounding response to the user.
+
+---
+
+## Key Parts of the Script
+
+- **Tool Schema:**  
+  This defines the function the model can call — what it’s called (`get_weather`), what arguments it expects (`latitude`, `longitude`), and how it’s structured.
+
+- **OpenAI `responses.create()`:**  
+  This is the main API call that sends the user's message and the available tool schema to the model. The model will choose whether to call the tool.
+
+- **Tool Call Handling:**  
+  If the model calls a tool, your script detects it, parses the arguments, executes your local Python function, and sends the result back to the model.
+
+- **Natural Language Output:**  
+  The model then responds using the tool result, e.g., _"The current temperature in Boston is 14°C."_ If no tool is needed (e.g., _“Who is the president of France?”_), the model will just respond normally.
+
+---
+
+# Advanced Tool Calling: Sentiment Plotter Agent
+
+In this version of our tool-calling system, we go beyond a single API call and create a multi-tool agent that can:
+
+1. Retrieve live news articles from the Guardian API  
+2. Ask the model to analyze their sentiment on a 1–10 scale  
+3. Save the structured sentiment results to a CSV  
+4. Generate a plot showing sentiment over time
+
+---
+
+## What This Script Does
+
+This more advanced assistant reasons through multiple steps. It chooses when to call tools, chains tool outputs into new inputs, and uses those results to answer complex questions. For example:
+
+> _"Generate me a plot of the sentiment of the 50 most recent articles about Harvard."_
+
+Here’s what happens under the hood:
+
+1. **The model calls `get_news_articles()`**, providing a search query like `"harvard"` and an output path like `"harvard_articles.csv"`.
+
+2. **You fetch the articles from the Guardian API** and save them as a CSV. The article `date` and `bodyText` fields are preserved.
+
+3. **The agent is given the list of articles (with datetime + text)** and instructed to call `analyze_sentiment()` on them.
+
+4. **The model rates each article’s sentiment** on a scale of 1 (very negative) to 10 (very positive) and returns the results in a structured format.
+
+5. **The sentiment results are saved to a CSV**, ready for visualization.
+
+6. **Finally, the model calls `graph_data()`**, specifying which CSV to use, what the x/y axes should be (e.g., datetime vs. sentiment), and how to label the graph.
+
+7. **A line graph is generated**, showing sentiment trends over time.
+
+---
+
+## Key Features of This Bot
+
+- 🧠 **LLM-guided workflow:** The model reasons about what tools to use, when to use them, and in what order.
+- 📈 **Structured sentiment output:** Sentiment scores are numeric and tied to article timestamps.
+- 🗃️ **Reusable artifacts:** Each step produces a file — CSVs and PNGs — that you can use in other tools or apps.
+- 🧩 **Tool chaining:** The output of one function becomes the input to the next. You don’t need to manually decide what to do next — the agent does.
+
+---
+
+## Why This Matters
+
+This is a foundational pattern in modern AI development:  
+- You provide tools (functions),  
+- The model makes decisions about how to use them,  
+- And your backend takes care of execution and storage.
+
+This approach is scalable, safe, and testable — you can add tools for anything (like `send_email`, `summarize_csv`, or `classify_tone`) and the model will know how to use them.
+
+Next steps might include adding:
+- Chunking for longer article sets
+- Support for bar/line/scatter plots
+- APIs for uploading the results to a dashboard or report
+
+This is how assistants grow from single-turn bots into real agents.
+
