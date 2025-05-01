@@ -22,6 +22,50 @@
    This environment variable is required for the script to authenticate with OpenAI.
 
 ---
+## Activity 1: Build & Run a Simple Agent
+
+In this activity you’ll use the `agents` framework and the `Runner` to:
+
+- Install and import the OpenAI Agents SDK  
+- Wire up a built-in `WebSearchTool` plus a custom `square` function  
+- Observe how the agent chooses and executes tools at runtime
+
+
+### Script Walkthrough
+
+1. **Tool Definitions**  
+   - `@function_tool` wraps `square(x)` so the agent can call it.  
+   - `WebSearchTool()` is registered to fetch live data.
+
+2. **Agent Configuration**  
+   ```python
+   agent = Agent(
+       name="Agent",
+       tools=[ WebSearchTool(), square ],
+       model="gpt-4.1"
+   )
+   ```
+   - The agent knows **which** tools are available and **how** to call them.
+   - It uses your OpenAI key to power the LLM reasoning over prompts and tool calls.
+3. **Runner Orchestration**  
+   ```python
+   result = await Runner.run(agent, prompt)
+   print(result.final_output)
+   ```
+   - `Runner.run(...)` sends your prompt to the agent,  
+   - The agent decides “search” vs. “square” under the hood,  
+   - Executes the chosen tool, then returns the final output.
+
+4. **Interactive Prompts**  
+   - “What’s the weather in Paris today?” → triggers `WebSearchTool`.  
+   - “What is the square of 3.7545624?” → triggers `square(...)`.
+
+> **Extension:** Uncomment and try the multi-step prompt to see how the agent decomposes complex instructions.
+
+---
+
+
+## Activity 2: Multi-Agent Workflows, Guardrails, Handoffs, oh my!
 
 ## Script Walkthrough
 
@@ -131,6 +175,14 @@ Now it’s your turn to **vibe-code**! Pick at least one of these challenges:
    - Prevent tutors from giving full solutions — only hints and guiding questions.
 3. **Academic Integrity guardrail**  
    - Detect “please solve my entire assignment” requests and either refuse or provide high-level guidance only.
+
+## Function Calling Experiments
+
+- **Write a new `@function_tool`** for a small utility (e.g., `summarize_text`, `translate_text`) and register it with the triage agent.
+- **Observe** how the agent selects between tools when you ask combined queries (e.g., “Summarize this article, then square the word count”).
+- **Chain** your new tool call after existing ones in your guardrail or handoff functions to see multi-step function calling in action.
+- **Challenge:** Implement conditional tool invocation inside a custom `@function_tool` definition and test its behavior.
+
 
 > **Bonus:** Combine two or more ideas.  
 > When you’re done, rerun the script, re-visit your traces, and share what you built!
